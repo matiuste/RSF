@@ -1,4 +1,4 @@
-# [Paper Under Revision] Lightweight Detection and Model Attribution of Synthetic Speech via Residual Statistical Fingerprints.
+# [Interspeech 2026-Long Track] Lightweight Detection and Model Attribution of Synthetic Speech via Residual Statistical Fingerprints.
 
 We propose a simple, training-free method for detecting AI-generated speech and attributing it to its source model by leveraging standardized average residuals as distinctive fingerprints. 
 Our approach effectively addresses single-model attribution, multi-model attribution, synthetic versus real speech classification, and out-of-domain detection; achieving high accuracy and robustness across diverse speech synthesis systems.
@@ -62,3 +62,17 @@ python train_model.py \
   --classification_type binary \
   --batchsize 128
   ```
+
+### Citation
+If you find value in this repository, please consider citing the preprint of our paper:
+```bibtex
+@inproceedings{pizarro26_interspeech,
+  title     = {{Lightweight Detection and Model Attribution of Synthetic Speech via Residual Statistical Fingerprints}},
+  author    = {Matías Pizarro and Mike Laszkiewicz and Dorothea Kolossa and Asja Fischer},
+  year      = {2026},
+  booktitle = {{Interspeech 2026 [Long Track]}},
+  pages     = {3071--3080},
+  doi       = {10.21437/Interspeech.2026-1361},
+  issn      = {2958-1796},
+}
+```
