@@ -5,7 +5,7 @@ Our approach effectively addresses single-model attribution, multi-model attribu
 
 ![logo](resources/single_model.png) 
 
-This paper [Lightweight Detection and Model Attribution of Synthetic Speech via Residual Statistical Fingerprints](https://github.com/blindconf/fingerprint) has been accepted to Interspeech 2026 (Long Track). A demo with a selection of fake audio samples from different AI-Generated models employed in our experiments is available online: [Fingerprint Demo](https://blindconf.github.io/fingerprint_demo/).
+This paper [Lightweight Detection and Model Attribution of Synthetic Speech via Residual Statistical Fingerprints](https://www.isca-archive.org/interspeech_2026/pizarro26_interspeech.html) has been accepted to Interspeech 2026 (Long Track). A demo with a selection of fake audio samples from different AI-Generated models employed in our experiments is available online: [Fingerprint Demo](https://matiuste.github.io/RSF_demo/).
 > As speech generation technologies advance, so do risks of impersonation, misinformation, and spoofing.
 > We present a lightweight, training-free method for synthetic speech detection and source model attribution.
 > Our method builds on model-specific fingerprints that are computed as the average of the differences between audio signals and their filtered versions, referred to as residuals.
